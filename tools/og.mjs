@@ -33,7 +33,7 @@ const WALL = [
 const HUES = ['#5393FF', '#EC4899', '#22C55E', '#F97316', '#8B5CF6'];
 const logo = fs.readFileSync(path.join(root, 'site/src/app/icon.svg'), 'utf8');
 
-// The size of the set across all three styles, rounded down to the hundred: "4,800+".
+// The size of the set across all three styles, rounded down to the hundred: "5,300+".
 const dist = path.join(root, 'packages/core/dist');
 const total = ['icons.json', 'duotone/icons.json', 'line/icons.json']
   .reduce((n, f) => n + JSON.parse(fs.readFileSync(path.join(dist, f), 'utf8')).length, 0);
@@ -104,7 +104,7 @@ const page = (bundle) => `<!doctype html><meta charset="utf-8">
 <div class="copy">
   <div class="brand">${logo}<span>Kubai Icons</span></div>
   <h1>Every icon<br>knows its move</h1>
-  <p class="sub">${count} animated icons in 3 styles,<br>for React, Vue, Svelte, Solid, SwiftUI<br>and plain JavaScript.</p>
+  <p class="sub">${count} animated icons in 3 styles,<br>for React, Vue, Svelte, SwiftUI and plain JavaScript.</p>
 </div>
 <script>${bundle.replace(/<\/script/g, '<\\/script')}</script>`;
 
