@@ -6,7 +6,7 @@
 
 <p align="center">
   <strong>An agent skill that draws animated icons in one consistent style.</strong><br />
-  Plus 5,300+ open-source icons drawn with it, for React, Vue, Svelte, SwiftUI and plain JavaScript.
+  Plus 5,300+ open-source icons drawn with it, for React, Vue, Svelte, Solid, SwiftUI and plain JavaScript.
 </p>
 
 <p align="center">
@@ -25,7 +25,7 @@
 | Part | What you get |
 | --- | --- |
 | **Agent skill** | The rules, engine and self-check that draw every icon in one hand. Give Claude Code, Codex or another coding agent a product, and it draws the icons that product needs. |
-| **Icon library** | 5,300+ icons in three styles: over 1,500 objects, plus badged and slashed "off" versions. For React, Vue, Svelte, SwiftUI, plain JavaScript, web components (Solid included) and static SVG. MIT licensed. |
+| **Icon library** | 5,300+ icons in three styles: over 1,500 objects, plus badged and slashed "off" versions. For React, Vue, Svelte, Solid, SwiftUI, plain JavaScript, web components and static SVG. MIT licensed. |
 | **Website** | [icons.kubai.design](https://icons.kubai.design/), in 16 languages. Search every icon by name, shape or meaning, recolor it, copy its code or a prompt for your agent, download it as SVG or PNG, and save a collection as a ZIP. |
 
 ## Install the skill
@@ -122,11 +122,10 @@ Ask for "line", "outline" or "stroke" icons, icons in the manner of SF Symbols, 
 | [`kubai-icons-react`](packages/react) | React 18+ and Next.js, server rendering included |
 | [`kubai-icons-vue`](packages/vue) | Vue 3 and Nuxt |
 | [`kubai-icons-svelte`](packages/svelte) | Svelte 5.20+ and SvelteKit |
+| [`kubai-icons-solid`](packages/solid) | Solid 1.9+ and SolidStart |
 | [`kubai-icons`](packages/core) | Any page: a framework-free API and the `<kubai-icon>` web component |
 | [`kubai-icons-static`](packages/static) | Standalone SVG files for `<img>`, design tools, native apps and CDNs |
 | [`KubaiIcons`](packages/swift) (Swift Package) | SwiftUI on iOS, macOS, visionOS, tvOS and watchOS: every style, drawn and animated natively |
-
-Solid has no package yet. Use the `<kubai-icon>` web component from `kubai-icons` there; the [web component guide](https://icons.kubai.design/docs/guides/no-build/#solid) shows how, and what it can't do that a package can.
 
 ```bash
 npm i kubai-icons-react
