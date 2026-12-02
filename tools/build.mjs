@@ -441,7 +441,7 @@ With no build step:
 
 Each file includes a margin for the drop shadow, so a 28px image matches a live icon at 24px. For another color: \`${SITE}/api/icon/folder.svg?color=EC4899\`.
 
-The line and two-tone icons are also on Iconify as \`kubai-line\` and \`kubai-duotone\` (for example \`kubai-line:folder\`, or \`@iconify-json/kubai-line\` for UnoCSS, Tailwind CSS and Astro Icon). Iconify icons are static, without the hover motion.
+The line and two-tone icons are also on Iconify as \`kubai-line\` and \`kubai-duotone\` (for example \`kubai-line:folder\`, or \`@iconify-json/kubai-line\` for UnoCSS, Tailwind CSS and Astro Icon). In Tailwind CSS 4 with \`@iconify/tailwind4\` the class is \`icon-[kubai-line--folder]\`; UnoCSS's icons preset needs \`iconifyCollectionsNames: ['kubai-line', 'kubai-duotone']\` before \`i-kubai-line-folder\` works. Iconify icons are static, without the hover motion. Details, including the Iconify plugin for Figma: ${SITE}/docs/guides/iconify/
 
 Xcode asset catalogs and \`NSImage\` render SVG masks at low resolution and leave out drop shadows. Most layered files use masks, as do some line and two-tone files, so they look blurry in Xcode at larger sizes. For SwiftUI, use the Swift package below.
 
@@ -507,6 +507,7 @@ New icons come out in new releases. Icons marked "since" a version need at least
 - [Swift](${SITE}/docs/swift/): all three styles in SwiftUI
 - [Two-tone style](${SITE}/docs/guides/duotone/): the solid two-tone icons and how to switch to them
 - [Line style](${SITE}/docs/guides/line/): the line icons, their stroke width and four variants
+- [Iconify](${SITE}/docs/guides/iconify/): the line and two-tone icons as the Iconify sets kubai-line and kubai-duotone, in Iconify components, Tailwind CSS, UnoCSS, the Iconify API and the Iconify plugin for Figma
 - [Customize](${SITE}/docs/customize/): color, variants, badges and triggers
 - [Accessibility](${SITE}/docs/accessibility/)
 - [Performance](${SITE}/docs/performance/)
